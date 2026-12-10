@@ -42,6 +42,10 @@ The few-reviews café moves towards the average; the well-loved one keeps its pl
 ## Screens
 
 <p align="center">
+  <img src="docs/screen-01.jpg" width="100%" alt="BREW on a laptop and a phone" />
+</p>
+
+<p align="center">
   <img src="docs/screen-02.jpg" width="49%" alt="Ranked café cards on a laptop" />
   <img src="docs/screen-03.jpg" width="49%" alt="BREW on three phones" />
 </p>
