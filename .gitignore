@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+
+
+# Thmanyah font files are licensed and must not be shared: download them from thmanyah.com
+public/fonts/
